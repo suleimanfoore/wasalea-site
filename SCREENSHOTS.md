@@ -1,5 +1,19 @@
 # Product screenshots
 
+## Rule for this folder
+
+**Open every image and read it before staging or deploying it.** Not the
+script that produced it, not the message that delivered it: the image.
+
+Files arrive in this folder from outside this session, and this folder is
+both the repository and the deploy directory, so anything dropped here is
+published twice over. Stage screenshots **by name**, never with
+`git add -A`.
+
+Check the whole frame, including sidebars, footers and counters, not just
+the main panel. A placeholder frame costs nothing; the alternative cannot
+be undone once it is public.
+
 **Six of the eight slots are filled.** The two still open:
 
 - `restore-points.png` - the Cloud backups card needs S3 credentials, which the
