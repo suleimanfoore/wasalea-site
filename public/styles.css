@@ -438,3 +438,6 @@ dd, .dl-meta, .hero-meta { font-variant-numeric: tabular-nums; }
   .footer-inner { grid-template-columns: 1.7fr 1fr 1fr; column-gap: 40px; }
   .footer-legal { grid-column: 1 / -1; }
 }
+
+/* A product label introducing a second block of claims in the same section. */
+.grid + .product-badge { margin-top: 40px; }
