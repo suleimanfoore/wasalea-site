@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wasalea | Liquidity Manager for M-PESA Agent Businesses</title>
-<meta name="description" content="Manage mobile money float, agent deployments, collections and outstanding balances with Liquidity Manager by Wasalea. Desktop software for Windows and Mac, with a read-only Android tablet companion.">
+<title>Wasalea | Software for M-PESA agent businesses</title>
+<meta name="description" content="Software for mobile money dealers and super-agents in Kenya. Agent Monitor collects and analyses your agents' transaction data automatically; Liquidity Manager tracks the float you deploy to them.">
 <link rel="canonical" href="https://wasalea.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://wasalea.com/">
 <meta property="og:site_name" content="Wasalea">
-<meta property="og:title" content="Wasalea | Liquidity Manager for M-PESA Agent Businesses">
-<meta property="og:description" content="Know exactly where your float is. Track every shilling deployed to your agents, from the morning deployment to the evening repayment.">
+<meta property="og:title" content="Wasalea | Software for M-PESA agent businesses">
+<meta property="og:description" content="Agent Monitor collects what your agents are doing and flags what looks wrong. Liquidity Manager tracks the float you deploy to them.">
 <meta property="og:locale" content="en_KE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1c16">
@@ -28,6 +28,15 @@
       "url": "https://wasalea.com/",
       "description": "Wasalea builds practical software that helps businesses improve operational control, financial visibility and decision-making.",
       "areaServed": "KE"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Agent Monitor",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows",
+      "url": "https://wasalea.com/#monitor",
+      "description": "Collects M-PESA agent transaction data automatically, reports per-agent performance and commission, and flags anomalies and suspicious activity. In early access.",
+      "publisher": { "@id": "https://wasalea.com/#organization" }
     },
     {
       "@type": "SoftwareApplication",
@@ -62,7 +71,8 @@
     </button>
 
     <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="#product">Product</a>
+      <a href="#monitor">Agent Monitor</a>
+      <a href="#liquidity">Liquidity Manager</a>
       <a href="#features">Features</a>
       <a href="#security">Reliability</a>
       <a href="#download">Download</a>
@@ -78,32 +88,101 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Wasalea &nbsp;·&nbsp; Flagship product</p>
-        <p class="product-badge">Liquidity Manager</p>
-        <h1>Know exactly where your float is.</h1>
+        <p class="eyebrow">Wasalea</p>
+        <h1>Software for the money that moves through agents.</h1>
         <p class="lede">
-          Every shilling of float and cash you deploy to your agents, tracked from the
-          morning deployment to the evening repayment — with what each one still owes
-          you visible at a glance.
+          Two products for mobile money dealers and super&#8209;agents in Kenya: one that
+          shows you what your agents are actually doing, and one that tracks the float
+          you put in their hands.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#contact" data-enquiry="Product demonstration">Request a demo</a>
-          <a class="btn btn-ghost" href="#download">Download Liquidity Manager</a>
+          <a class="btn btn-primary" href="#monitor">Agent Monitor</a>
+          <a class="btn btn-ghost" href="#liquidity">Liquidity Manager</a>
         </div>
-        <p class="hero-meta">
-          Version <span data-release="version">3.1.1</span> &nbsp;·&nbsp; Windows &amp; macOS &nbsp;·&nbsp;
-          Read&#8209;only Android tablet companion
-        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AGENT MONITOR (flagship) ============ -->
+  <section class="section" id="monitor">
+    <div class="wrap">
+      <p class="eyebrow">Flagship product &nbsp;·&nbsp; Early access</p>
+      <p class="product-badge">Agent Monitor</p>
+      <h2 class="section-title">Your agents' numbers, without anyone typing them in.</h2>
+      <p class="prose">
+        Agent Monitor collects your agents' transaction data on its own, works out what it
+        means, and tells you when something looks wrong. No one logs into a portal every
+        morning, copies figures into a spreadsheet, or discovers a problem three weeks late.
+      </p>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Collected for you</h3>
+          <p>The data comes in by itself, on a schedule. What normally costs someone an hour of portal work every morning stops being a job at all.</p>
+        </article>
+        <article class="card">
+          <h3>Per-agent performance and commission</h3>
+          <p>Volumes, transaction counts and commission for every agent in the network, with the detail behind any one of them a click away.</p>
+        </article>
+        <article class="card">
+          <h3>Anomalies and suspicious activity</h3>
+          <p>The thing a spreadsheet cannot do: flag the agent whose pattern changed. Unusual volumes, odd timing, activity that does not match the rest of the network.</p>
+        </article>
+        <article class="card">
+          <h3>One installer, nothing to sign into</h3>
+          <p>No account, no admin console, no licence file to keep safe. You run an installer once and it works from your own machine.</p>
+        </article>
       </div>
 
-      <div class="hero-shot">
-        <figure class="shot shot-lg">
-          <div class="shot-frame shot-hero">
-            <img src="/assets/shots/dashboard.png"
-                 alt="Liquidity Manager dashboard showing total client outstanding of KES 776,000 against KES 7,774,000 available funds, a bar showing funds cover 91% of total exposure, and a 14-day chart of money deployed and collected"
-                 width="1803" height="1035" fetchpriority="high" decoding="async">
+      <div class="shot-grid">
+        <figure class="shot">
+          <div class="shot-frame shot-pending" role="img" aria-label="Product screenshot to be added: Agent Monitor network overview">
+            <span class="shot-pending-kicker">Screenshot to come</span>
+            <span class="shot-pending-name">Network overview</span>
           </div>
+          <figcaption>The whole network on one screen.</figcaption>
         </figure>
+        <figure class="shot">
+          <div class="shot-frame shot-pending" role="img" aria-label="Product screenshot to be added: Agent Monitor alerts">
+            <span class="shot-pending-kicker">Screenshot to come</span>
+            <span class="shot-pending-name">Alerts</span>
+          </div>
+          <figcaption>What changed, and which agent it changed for.</figcaption>
+        </figure>
+      </div>
+
+      <div class="notice">
+        <h3>Early access</h3>
+        <p>
+          Agent Monitor is in use with a small number of businesses and is not generally
+          available yet. We would rather say that than sell you something still finding its
+          feet. If you run a network and the idea is useful to you, tell us — early
+          customers shape what it does next, and we work closely with them.
+          <a href="#contact" data-enquiry="Agent Monitor early access">Ask about early access.</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIQUIDITY MANAGER ============ -->
+  <section class="section section-alt" id="liquidity">
+    <div class="wrap">
+      <p class="eyebrow">Second product &nbsp;·&nbsp; Available now</p>
+      <p class="product-badge">Liquidity Manager</p>
+      <h2 class="section-title">Know exactly where your float is.</h2>
+      <p class="prose">
+        Every shilling of float and cash you deploy to your agents, tracked from the morning
+        deployment to the evening repayment — with what each one still owes you visible at a
+        glance. Where Agent Monitor watches what your agents do, this tracks what you have
+        given them.
+      </p>
+      <p class="hero-meta">
+        Version <span data-release="version">3.1.1</span> &nbsp;·&nbsp; Windows &amp; macOS
+        &nbsp;·&nbsp; Read&#8209;only Android tablet companion
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download">Download Liquidity Manager</a>
+        <a class="btn btn-ghost" href="#contact" data-enquiry="Product demonstration">Request a demo</a>
       </div>
     </div>
   </section>
@@ -487,14 +566,15 @@
         happening in their operation.
       </p>
       <p class="prose">
-        <strong>Liquidity Manager is our first flagship product</strong>, built for mobile money
-        dealers, super-agents and M&#8209;PESA agent businesses to manage deployments,
-        collections and outstanding balances. Kenya is the market we know best; the problems
-        the software solves are not unique to it.
+        <strong>Agent Monitor is our flagship product</strong>, built to collect and make
+        sense of what a network of agents is actually doing. <strong>Liquidity Manager</strong>,
+        our first, tracks the float and cash deployed to those agents. Both are built for
+        mobile money dealers, super&#8209;agents and M&#8209;PESA agent businesses. Kenya is the
+        market we know best; the problems the software solves are not unique to it.
       </p>
       <p class="prose">
-        More products will follow. We would rather say that plainly than pretend there are
-        already several.
+        More will follow. We would rather say that plainly than pretend there is already a
+        catalogue.
       </p>
     </div>
   </section>
@@ -513,6 +593,7 @@
         <div class="field">
           <label for="f-enquiry">What can we help with?</label>
           <select id="f-enquiry" name="enquiry">
+            <option>Agent Monitor early access</option>
             <option>Product demonstration</option>
             <option>Personalised quote</option>
             <option>Android tablet companion</option>
@@ -608,7 +689,8 @@
 
     <nav class="footer-nav" aria-label="Product">
       <h2>Product</h2>
-      <a href="#product">Screens</a>
+      <a href="#monitor">Agent Monitor</a>
+      <a href="#liquidity">Liquidity Manager</a>
       <a href="#features">Features</a>
       <a href="#security">Reliability</a>
       <a href="#security">Support</a>
