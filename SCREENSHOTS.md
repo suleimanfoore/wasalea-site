@@ -156,14 +156,30 @@ it surfaces findings the pipeline has already computed. The desktop app's
 and some rules overlap, so a caption written for one will overclaim if it is
 reused for the other.
 
-### Two things that may date these
+### Branding, and the one gap left
 
-**They say MABI.** The sidebar wordmark and strapline in all six read
-"MABI · Agent business intelligence". A rename to **Agent Monitor** was
-written but, as of this commit, neither committed nor deployed. If that
-rename ships, these six are stale on the day it does and need recapturing;
-the Clerk hosted sign-in page carries the name separately and is changed
-from the Clerk dashboard, not from code.
+The six above were recaptured on 26 Dec, after the rename shipped, and they
+match the live site: the wordmark reads **Agent Monitor** over **Wasalea**, a
+Sign out button sits in the top bar, and the served HTML has no occurrence of
+MABI or DegDeg. The data is unchanged - same seed, same figures - so only the
+branding and that button differ from the set captured the day before.
+
+**Clerk's hosted sign-in page** at accounts.wasalea.com carries the name
+separately, as a dashboard setting rather than anything in the repository, and
+it has been changed too - its environment endpoint reports an application name
+of "Agent Monitor". Nothing public still shows the old name.
+
+A sign-in screen is the one shot not worth taking yet, for a different reason:
+Clerk's logo and favicon fields are still empty, so the card would show the
+right name above a blank space where the mark belongs. Those are a manual
+upload in the Clerk dashboard.
+
+### Two smaller things, both deliberate
+
+**The footer no longer credits DegDeg Agent Monitor.** It now reads "Read-only
+view of the data collected from your M-PESA portals." With the desktop app and
+the web viewer both called Agent Monitor, the old credit read as a second
+product. It is one line to put back if the two should be presented as a family.
 
 **The Access banner names Clerk** as the identity provider, which tells a
 visitor which auth vendor the product uses. Left as captured; crop it if that
