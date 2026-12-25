@@ -116,3 +116,55 @@ answer. The check that works is the one at the top of this file, plus grepping a
 suspect string against `degdeg_analytics_data/` in the mpesa-agent-automation
 repo. An earlier set was taken down on the plausibility reasoning and the strings
 turned out to appear nowhere in the live data.
+
+## Agent Monitor web viewer shots
+
+Six files, captured 26 Dec 2026 against synthetic data:
+
+| file | screen |
+|---|---|
+| `web-dashboard.png` | Overview as an admin — KPI tiles, float movement, transaction mix, busiest tills |
+| `web-agents.png` | Agents list — 168 tills, filters, commission with an as-of date |
+| `web-agent-detail.png` | One agent — balances, two charts, a reconciling transaction ledger |
+| `web-alerts.png` | Open findings — 14 across 3 super agents |
+| `web-admin.png` | Access — who sees which super agents |
+| `web-member-scope.png` | The same Overview as a restricted member, for contrast |
+
+Organisation "Acacia Retail Group", 168 tills across THIKA ROAD, WESTLANDS HUB
+and KAREN AGENTS, invented business names, masked phone numbers, generated
+receipt numbers. No real customer identifier appears in any of them.
+
+### How these differ from the desktop set
+
+The desktop shots take the real bundle and replace every value in it. These
+start from nothing true at all: a seeded generator in the MABI repo
+(`demo/synthetic.js`) writes a bundle in the real schema, and the actual
+application serves it — same routes, same templates, same chart code, same
+authorization checks. Nothing was stubbed at the view layer, so these are
+photographs of the real product pointed at invented data.
+
+The leak check was programmatic as well as visual: the rendered HTML of all
+seven pages was grepped for the customer's business name, tenant id, every
+super-agent spelling, the bucket name and the live hostnames, with no hits.
+
+### Captioning
+
+`web-alerts.png` is the product's **Alerts** page. The session that owns that
+code asked that it be captioned as alerts or findings and nothing stronger —
+it surfaces findings the pipeline has already computed. The desktop app's
+`degdeg-suspicious.png` is the fraud-rule screen proper. The two look similar
+and some rules overlap, so a caption written for one will overclaim if it is
+reused for the other.
+
+### Two things that may date these
+
+**They say MABI.** The sidebar wordmark and strapline in all six read
+"MABI · Agent business intelligence". A rename to **Agent Monitor** was
+written but, as of this commit, neither committed nor deployed. If that
+rename ships, these six are stale on the day it does and need recapturing;
+the Clerk hosted sign-in page carries the name separately and is changed
+from the Clerk dashboard, not from code.
+
+**The Access banner names Clerk** as the identity provider, which tells a
+visitor which auth vendor the product uses. Left as captured; crop it if that
+matters.
