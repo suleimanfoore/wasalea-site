@@ -184,3 +184,34 @@ product. It is one line to put back if the two should be presented as a family.
 **The Access banner names Clerk** as the identity provider, which tells a
 visitor which auth vendor the product uses. Left as captured; crop it if that
 matters.
+
+## The sign-in card
+
+`web-sign-in.png` - Clerk's hosted sign-in page at accounts.wasalea.com, the
+first thing a customer sees. The mark, "Sign in to Agent Monitor", Continue
+with Google, an empty email field, the Continue button, and Clerk's "Secured
+by" badge. Captured signed out in an isolated browser: no account, no email,
+no organisation, no placeholder standing in for real data.
+
+**It is 586x601, where the other six are 3200px wide.** Cloudflare's bot
+protection fronts that hostname, so the headless-Chrome path that produced
+everything else returns a security-verification page instead of the card. This
+one had to come from a real browser and is cropped from a JPEG. It is fine at
+the size a page would draw a sign-in card and will not survive being blown up,
+so give it a narrower slot than the dashboards rather than a full-width one.
+
+**The purple Continue button is Clerk's default (#6c47ff), and it stays.**
+That is a decision, not an oversight: it is what a visitor actually sees when
+they sign in, so the screenshot is accurate. Do not "correct" it to the app's
+blue, and do not recapture this file to match the dashboards.
+
+The "Secured by Clerk" badge names the identity provider, as the Access page
+banner does. Same consideration, same answer: left as captured.
+
+### A second reason to open the image
+
+The first attempt at this file produced a 2400x1560 PNG of Cloudflare's
+"Performing security verification" page, saved under this same filename. Right
+format, plausible size, larger than the real capture - it would have passed any
+check that did not involve looking at it. It was caught by opening it, deleted,
+and never reached this repository.
