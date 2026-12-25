@@ -441,3 +441,8 @@ dd, .dl-meta, .hero-meta { font-variant-numeric: tabular-nums; }
 
 /* A product label introducing a second block of claims in the same section. */
 .grid + .product-badge { margin-top: 40px; }
+
+/* Customer login: a signpost for people who already pay, not a call to
+   action competing with the demo request. Quieter than the nav links. */
+.nav-login { color: var(--ink-faint) !important; }
+.nav-login:hover { color: var(--ink) !important; }
