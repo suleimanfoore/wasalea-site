@@ -25,7 +25,7 @@ const MAX = {
 // trusted - a reader of the email should be able to tell the difference.
 const ENQUIRY_CHOICES = [
   'Agent Monitor early access', 'Product demonstration', 'Personalised quote',
-  'Android tablet companion', 'Technical support', 'Something else'
+  'Technical support', 'Something else'
 ];
 const AGENT_CHOICES = ['1 to 5', '6 to 20', '21 to 50', 'More than 50'];
 const METHOD_CHOICES = [
